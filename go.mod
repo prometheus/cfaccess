@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/cloudflare/cloudflared v0.0.0-20260306125340-d2a87e9b9345
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/prometheus/common v0.71.0
 	github.com/rs/zerolog v1.20.0
 	github.com/stretchr/testify v1.12.1
